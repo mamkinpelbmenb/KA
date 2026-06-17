@@ -1,0 +1,1 @@
+C:\Users\pavel\Desktop\Knight-Adventure-2D-Full-master\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\FramePacing\UnitySwappyWrapper.h

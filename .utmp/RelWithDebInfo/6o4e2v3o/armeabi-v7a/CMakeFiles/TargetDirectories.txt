@@ -1,0 +1,5 @@
+C:/Users/pavel/Desktop/Knight-Adventure-2D-Full-master/.utmp/RelWithDebInfo/6o4e2v3o/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/Users/pavel/Desktop/Knight-Adventure-2D-Full-master/.utmp/RelWithDebInfo/6o4e2v3o/armeabi-v7a/CMakeFiles/rebuild_cache.dir
+C:/Users/pavel/Desktop/Knight-Adventure-2D-Full-master/.utmp/RelWithDebInfo/6o4e2v3o/armeabi-v7a/FramePacing/CMakeFiles/swappywrapper.dir
+C:/Users/pavel/Desktop/Knight-Adventure-2D-Full-master/.utmp/RelWithDebInfo/6o4e2v3o/armeabi-v7a/FramePacing/CMakeFiles/edit_cache.dir
+C:/Users/pavel/Desktop/Knight-Adventure-2D-Full-master/.utmp/RelWithDebInfo/6o4e2v3o/armeabi-v7a/FramePacing/CMakeFiles/rebuild_cache.dir
